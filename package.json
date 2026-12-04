@@ -43,7 +43,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
     "@wxt-dev/module-vue": "1.0.3",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "jsdom": "31.0.1",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
