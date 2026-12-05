@@ -1,5 +1,36 @@
 # Changelog
 
+## [3.2.4](https://github.com/JabRef/JabRef-Browser-Extension/compare/v3.2.3...v3.2.4) (2026-12-05)
+
+
+### 🧹 Miscellaneous
+
+* **deps:** update dependency globals to v17.14.0 ([#762](https://github.com/JabRef/JabRef-Browser-Extension/issues/762)) ([a714211](https://github.com/JabRef/JabRef-Browser-Extension/commit/a7142114d75635b8d26dca737d2c6fbd4c4e4144))
+* **deps:** update dependency globals to v17.15.0 ([#776](https://github.com/JabRef/JabRef-Browser-Extension/issues/776)) ([1d47dc0](https://github.com/JabRef/JabRef-Browser-Extension/commit/1d47dc03f40ea40c6f8a81314752650713324c7e))
+* **deps:** update dependency jsdom to v30.1.3 ([#750](https://github.com/JabRef/JabRef-Browser-Extension/issues/750)) ([f04f3c1](https://github.com/JabRef/JabRef-Browser-Extension/commit/f04f3c1fb82fef9bdd0af51a2e9b5fc259442425))
+* **deps:** update dependency jsdom to v31 ([#772](https://github.com/JabRef/JabRef-Browser-Extension/issues/772)) ([a688e48](https://github.com/JabRef/JabRef-Browser-Extension/commit/a688e48f7f3d8fe79e5ec30eb6b347b4ba01ae52))
+* **deps:** update dependency node to v26 ([#760](https://github.com/JabRef/JabRef-Browser-Extension/issues/760)) ([5c7808f](https://github.com/JabRef/JabRef-Browser-Extension/commit/5c7808f26871ecc9065749d512ab09e69772683b))
+* **deps:** update dependency oxfmt to v0.75.0 ([#756](https://github.com/JabRef/JabRef-Browser-Extension/issues/756)) ([761a8d8](https://github.com/JabRef/JabRef-Browser-Extension/commit/761a8d8c0980017654e4c861615ec987844e70c9))
+* **deps:** update dependency oxfmt to v0.80.0 ([#768](https://github.com/JabRef/JabRef-Browser-Extension/issues/768)) ([5264494](https://github.com/JabRef/JabRef-Browser-Extension/commit/5264494c4df9647de94d039aa4fa7c93f5454122))
+* **deps:** update dependency oxfmt to v0.81.0 ([#774](https://github.com/JabRef/JabRef-Browser-Extension/issues/774)) ([d1184cb](https://github.com/JabRef/JabRef-Browser-Extension/commit/d1184cb1468f70969fa5151cfa88870243128ac0))
+* **deps:** update dependency oxlint to v1.90.0 ([#757](https://github.com/JabRef/JabRef-Browser-Extension/issues/757)) ([1ddbcab](https://github.com/JabRef/JabRef-Browser-Extension/commit/1ddbcabffc55af78a16fcdb4e5052c5b9245664c))
+* **deps:** update dependency oxlint to v1.95.0 ([#769](https://github.com/JabRef/JabRef-Browser-Extension/issues/769)) ([1d35c72](https://github.com/JabRef/JabRef-Browser-Extension/commit/1d35c728983f3ea650246ebc5121c1fcac748bd6))
+* **deps:** update dependency oxlint to v1.96.0 ([#775](https://github.com/JabRef/JabRef-Browser-Extension/issues/775)) ([fbad023](https://github.com/JabRef/JabRef-Browser-Extension/commit/fbad023372c961ba0dca6995b0193cf394fc07d1))
+* **deps:** update dependency vitest to v5.0.5 ([#751](https://github.com/JabRef/JabRef-Browser-Extension/issues/751)) ([6fe237d](https://github.com/JabRef/JabRef-Browser-Extension/commit/6fe237d4992b312fad3b41245bf4a6166eb79015))
+* **deps:** update dependency vitest to v5.1.0 ([#763](https://github.com/JabRef/JabRef-Browser-Extension/issues/763)) ([f6a5d7c](https://github.com/JabRef/JabRef-Browser-Extension/commit/f6a5d7cdd9c789c0a03f5ef206d1afc63f564b61))
+* **deps:** update dependency vitest to v5.1.2 ([#765](https://github.com/JabRef/JabRef-Browser-Extension/issues/765)) ([d7b1349](https://github.com/JabRef/JabRef-Browser-Extension/commit/d7b13493fb7d2d0a4d5efe293b69228677759347))
+* **deps:** update dependency vue to v3.5.44 ([#753](https://github.com/JabRef/JabRef-Browser-Extension/issues/753)) ([ddb6311](https://github.com/JabRef/JabRef-Browser-Extension/commit/ddb631162e1218526e0870a7ee261bf4695b7284))
+* **deps:** update dependency vue to v3.5.46 ([#766](https://github.com/JabRef/JabRef-Browser-Extension/issues/766)) ([1e8d88e](https://github.com/JabRef/JabRef-Browser-Extension/commit/1e8d88e79232cb4cc8d1e9f33d88fb35810b094a))
+* **deps:** update dependency vue-tsc to v3.3.14 ([#754](https://github.com/JabRef/JabRef-Browser-Extension/issues/754)) ([a61faf3](https://github.com/JabRef/JabRef-Browser-Extension/commit/a61faf3d7b8a45951aaca2dec3303f757bbe7d62))
+* **deps:** update dependency wxt to v0.21.5 ([#755](https://github.com/JabRef/JabRef-Browser-Extension/issues/755)) ([837dc4e](https://github.com/JabRef/JabRef-Browser-Extension/commit/837dc4eab546b9330024cba05cb2043112aa2bf5))
+* **deps:** update github-actions ([#758](https://github.com/JabRef/JabRef-Browser-Extension/issues/758)) ([776dea6](https://github.com/JabRef/JabRef-Browser-Extension/commit/776dea6f5b2a3b72d62ddcf4c5f4ee497880f04f))
+* **deps:** update github-actions ([#770](https://github.com/JabRef/JabRef-Browser-Extension/issues/770)) ([851d27c](https://github.com/JabRef/JabRef-Browser-Extension/commit/851d27ce67e0e91abf159d186d5b7bf58e68fbc9))
+* **deps:** update pnpm to v12.16.1 ([#759](https://github.com/JabRef/JabRef-Browser-Extension/issues/759)) ([44cf3a1](https://github.com/JabRef/JabRef-Browser-Extension/commit/44cf3a1c33fadbe5f62f89851609f4483ac645ad))
+* **deps:** update pnpm to v12.25.0 ([#771](https://github.com/JabRef/JabRef-Browser-Extension/issues/771)) ([dbc67b2](https://github.com/JabRef/JabRef-Browser-Extension/commit/dbc67b2832d219cca7ab789cd3011aa1fd02a103))
+* **deps:** update pnpm to v12.25.1 ([#773](https://github.com/JabRef/JabRef-Browser-Extension/issues/773)) ([7a80344](https://github.com/JabRef/JabRef-Browser-Extension/commit/7a80344d82767b2b96b4d5e9359132b8f6907972))
+* **deps:** update pnpm to v12.26.0 ([#777](https://github.com/JabRef/JabRef-Browser-Extension/issues/777)) ([ac78799](https://github.com/JabRef/JabRef-Browser-Extension/commit/ac787990ee151ba1fbc24cf3ec281b1f62fb0f80))
+* **deps:** update pnpm/action-setup action to v6.1.1 ([#761](https://github.com/JabRef/JabRef-Browser-Extension/issues/761)) ([19b097d](https://github.com/JabRef/JabRef-Browser-Extension/commit/19b097dd4a0c0eb7854d9eececebc129dc2e6a53))
+
 ## [3.2.3](https://github.com/JabRef/JabRef-Browser-Extension/compare/v3.2.2...v3.2.3) (2026-11-01)
 
 ### 🐛 Bug Fixes
