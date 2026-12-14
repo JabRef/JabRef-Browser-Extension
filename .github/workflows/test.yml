@@ -2,14 +2,15 @@ name: Tests
 
 on:
   pull_request:
+  merge_group:
   push:
     branches:
       - main
-  merge_group:
   workflow_dispatch:
 
 jobs:
   test:
+    name: test
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
