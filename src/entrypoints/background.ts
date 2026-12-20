@@ -22,7 +22,7 @@ export default defineBackground({
     Show/hide import button for the currently active tab, whenever the user navigates.
     */
     browser.tabs.onUpdated.addListener((tabId, changeInfo, _tab) => {
-      if (!changeInfo.url) {
+      if (changeInfo.status !== "complete" && !(changeInfo.url && _tab.status === "complete")) {
         return;
       }
       browser.tabs
@@ -31,7 +31,7 @@ export default defineBackground({
           currentWindow: true,
         })
         .then((tabs) => {
-          if (tabId === tabs[0].id) {
+          if (tabs[0] && tabId === tabs[0].id) {
             var tab = tabs[0];
             installInTab(tab);
           }
