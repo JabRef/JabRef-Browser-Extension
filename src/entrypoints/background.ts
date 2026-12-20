@@ -20,7 +20,7 @@ export default defineBackground({
 
     /*
     Show/hide import button for the currently active tab, whenever the user navigates.
-*/
+    */
     browser.tabs.onUpdated.addListener((tabId, changeInfo, _tab) => {
       if (!changeInfo.url) {
         return;
@@ -40,14 +40,14 @@ export default defineBackground({
 
     /*
     Remove translator information when tab is closed.
-*/
+    */
     browser.tabs.onRemoved.addListener((tabId, _removeInfo) => {
       tabInfo.delete(tabId);
     });
 
     /*
     Disable add-on for special browser pages
-*/
+    */
     function isDisabledForURL(url) {
       return (
         url.includes("chrome://") ||
@@ -65,7 +65,7 @@ export default defineBackground({
 
     Zotero.Connector_Browser.onPageLoad is the original function from the Zotero Connector,
     see https://github.com/zotero/zotero-connectors/blob/dac609fb9dea1e98dbcc73387b05f7af5ef7814d/src/browserExt/background.js#L968.
-*/
+    */
     function installInTab(tab) {
       if (isDisabledForURL(tab.url)) {
         return;
@@ -101,7 +101,7 @@ export default defineBackground({
 
     /*
     Looks for potential translators for the given tab.
-*/
+    */
     async function lookForTranslators(tab) {
       console.log("JabRef: Searching for translators for %o", tab);
 
@@ -233,7 +233,7 @@ export default defineBackground({
     /*
     Is called after lookForTranslators found matching translators.
     We need to hide or show the page action accordingly.
-*/
+    */
     function onTranslators(translatorsInfo, tabId) {
       if (!translatorsInfo || translatorsInfo.length === 0) {
         console.log(`JabRef: Found no suitable translators for tab ${tabId}`);
