@@ -362,7 +362,7 @@ export default defineBackground({
           if (info && info.isPDF) {
             console.log("JabRef: Export PDF in tab %o", JSON.parse(JSON.stringify(tab)));
             await savePdf(tab);
-          } else if (!info.translatorsInfo) {
+          } else if (!info?.translatorsInfo?.length) {
             console.log(
               "JabRef: No translators, simple saving %o",
               JSON.parse(JSON.stringify(tab)),
