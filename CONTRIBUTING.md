@@ -35,12 +35,10 @@ The following commands are used to update the dependencies of the project; as we
 
 ## Release of new version
 
-- Increase version number in `package.json`
-- `pnpm build`
-- Upload to:
-  - https://addons.mozilla.org/en-US/developers/addon/jabref/versions/submit/
-  - https://chrome.google.com/u/2/webstore/devconsole/26c4c347-9aa1-48d8-8a22-1c79fd3a597e/bifehkofibaamoeaopjglfkddgkijdlh/edit/package
+- Merge the release pull request opened by release-please. The `release` workflow then submits the new version to:
+  - Firefox: https://addons.mozilla.org/en-US/developers/addon/jabref/versions/
+  - Chrome: https://chrome.google.com/webstore/devconsole/
+  - Edge: https://partner.microsoft.com/en-us/dashboard/microsoftedge/2045cdc1-808f-43c4-8091-43e2dcaff53d/packages
+- For the other stores, run `pnpm zip` and upload the package from `.output` to:
   - https://addons.opera.com/developer/upload/
   - https://developer.apple.com/app-store-connect/
-- Remove the `key` field in `wxt.config.ts` and build again. Then upload to:
-  - https://partner.microsoft.com/en-us/dashboard/microsoftedge/2045cdc1-808f-43c4-8091-43e2dcaff53d/packages

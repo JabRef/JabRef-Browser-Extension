@@ -89,15 +89,19 @@ jobs:
         run: |
           pnpm wxt submit \
             ${{ github.event_name == 'pull_request' && '--dry-run' || '' }} \
-            --firefox-zip .output/*-firefox.zip --firefox-sources-zip .output/*-sources.zip
-
-        #--chrome-zip .output/*-chrome.zip \
-        #--edge-zip .output/{your-extension}-{version}-chrome.zip
+            --firefox-zip .output/*-firefox.zip --firefox-sources-zip .output/*-sources.zip \
+            --chrome-zip .output/*-chrome.zip \
+            --edge-zip .output/*-chrome.zip
         env:
-          #CHROME_EXTENSION_ID: ${{ secrets.CHROME_EXTENSION_ID }}
-          #CHROME_CLIENT_ID: ${{ secrets.CHROME_CLIENT_ID }}
-          #CHROME_CLIENT_SECRET: ${{ secrets.CHROME_CLIENT_SECRET }}
-          #CHROME_REFRESH_TOKEN: ${{ secrets.CHROME_REFRESH_TOKEN }}
+          # Without this, the discontinued v1.1 API is used
+          CHROME_API_VERSION: v2
+          CHROME_EXTENSION_ID: jjpmifkplmoejomgcbbndeeocmcdeopj
+          CHROME_PUBLISHER_ID: ${{ vars.CHROME_PUBLISHER_ID }}
+          CHROME_SERVICE_ACCOUNT_CLIENT_EMAIL: ${{ secrets.CHROME_SERVICE_ACCOUNT_CLIENT_EMAIL }}
+          CHROME_SERVICE_ACCOUNT_PRIVATE_KEY: ${{ secrets.CHROME_SERVICE_ACCOUNT_PRIVATE_KEY }}
+          EDGE_PRODUCT_ID: 2045cdc1-808f-43c4-8091-43e2dcaff53d
+          EDGE_CLIENT_ID: ${{ secrets.EDGE_CLIENT_ID }}
+          EDGE_API_KEY: ${{ secrets.EDGE_API_KEY }}
           FIREFOX_EXTENSION_ID: "@jabfox"
           FIREFOX_JWT_ISSUER: ${{ secrets.FIREFOX_JWT_ISSUER }}
           FIREFOX_JWT_SECRET: ${{ secrets.FIREFOX_JWT_SECRET }}
