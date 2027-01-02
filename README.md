@@ -6,7 +6,7 @@ Browser extension for users of the bibliographic reference manager [JabRef](http
 It automatically identifies and extracts bibliographic information on websites and sends them to JabRef with one click.
 
 When you find an interesting article through Google Scholar, the arXiv or journal websites, this browser extension allows you to add those references to JabRef.
-Even links to accompanying PDFs are sent to JabRef, where those documents can easily be downloaded, renamed and placed in the correct folder.
+Even links to accompanying PDFs are sent to JabRef, where those documents can easily be downloaded, renamed and placed in the correct folder. The extension can also download linked PDFs in the browser and send their local paths to JabRef instead.
 [A wide range of publisher sites, library catalogs and databases are supported](https://www.zotero.org/support/translators).
 
 _Please post any issues or suggestions [here on GitHub](https://github.com/JabRef/JabRef-Browser-Extension/issues)._

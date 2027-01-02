@@ -1,4 +1,5 @@
 import { defineBackground } from "wxt/utils/define-background";
+import { prepareForExport } from "../utils/prepareForExport.js";
 
 const browserAction = browser.pageAction || browser.action;
 browserAction.show = browserAction.show || browserAction.enable;
@@ -312,39 +313,6 @@ export default defineBackground({
     async function getConversionMode() {
       const cfg = await browser.storage.sync.get({ exportMode: "bibtex" });
       return cfg.exportMode || "bibtex";
-    }
-
-    async function prepareForExport(items) {
-      const { takeSnapshots } = await browser.storage.sync.get({ takeSnapshots: false });
-
-      for (var i = 0; i < items.length; i++) {
-        var item = items[i];
-        for (var j = 0; j < item.attachments.length; j++) {
-          var attachment = item.attachments[j];
-
-          var isLink =
-            attachment.mimeType === "text/html" || attachment.mimeType === "application/xhtml+xml";
-          if (isLink && attachment.snapshot !== false) {
-            // Snapshot
-            if (takeSnapshots && attachment.url) {
-              attachment.localPath = attachment.url;
-            } else {
-              // Ignore
-            }
-          } else {
-            // Normal file
-            // Pretend we downloaded the file since otherwise it is not exported
-            if (attachment.url) {
-              attachment.localPath = attachment.url;
-            }
-          }
-        }
-
-        // Fix date string
-        if (item.accessDate) {
-          item.accessDate = new Date().toISOString();
-        }
-      }
     }
 
     browser.runtime.onMessage.addListener(async function (message, sender, _sendResponse) {

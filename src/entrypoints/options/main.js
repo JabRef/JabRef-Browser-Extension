@@ -75,12 +75,14 @@ async function restoreOptions() {
   const options = await browser.storage.sync.get({
     exportMode: ExportMode.BibTeX,
     takeSnapshots: false,
+    downloadPdfs: false,
     retrieveCitationCounts: false,
     httpPort: DEFAULT_PORT,
   });
 
   console.log("exportMode = " + options.exportMode);
   console.log("takeSnapshots = " + options.takeSnapshots);
+  console.log("downloadPdfs = " + options.downloadPdfs);
   console.log("retrieveCitationCounts = " + options.retrieveCitationCounts);
   console.log("httpPort = " + options.httpPort);
   if (options.exportMode === ExportMode.BibLaTeX) {
@@ -92,6 +94,11 @@ async function restoreOptions() {
     document.getElementById("snapshotsOn").checked = true;
   } else {
     document.getElementById("snapshotsOff").checked = true;
+  }
+  if (options.downloadPdfs) {
+    document.getElementById("downloadPdfsOn").checked = true;
+  } else {
+    document.getElementById("downloadPdfsOff").checked = true;
   }
   if (options.retrieveCitationCounts) {
     document.getElementById("retrieveCitationCountsOn").checked = true;
@@ -111,11 +118,13 @@ function saveOptions() {
     exportMode = ExportMode.BibTeX;
   }
   var takeSnapshots = document.getElementById("snapshotsOn").checked;
+  var downloadPdfs = document.getElementById("downloadPdfsOn").checked;
   var retrieveCitationCounts = document.getElementById("retrieveCitationCountsOn").checked;
   var port = document.getElementById("portInput").value;
   const options = {
     exportMode: exportMode,
     takeSnapshots: takeSnapshots,
+    downloadPdfs: downloadPdfs,
     retrieveCitationCounts: retrieveCitationCounts,
     httpPort: port,
   };
@@ -132,6 +141,9 @@ async function init() {
 
   document.getElementById("snapshotsOn").addEventListener("change", () => saveOptions());
   document.getElementById("snapshotsOff").addEventListener("change", () => saveOptions());
+
+  document.getElementById("downloadPdfsOn").addEventListener("change", () => saveOptions());
+  document.getElementById("downloadPdfsOff").addEventListener("change", () => saveOptions());
 
   document
     .getElementById("retrieveCitationCountsOn")
