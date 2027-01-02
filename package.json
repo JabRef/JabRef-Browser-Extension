@@ -44,7 +44,7 @@
     "@tailwindcss/vite": "4.3.5",
     "@wxt-dev/module-vue": "1.0.3",
     "globals": "17.15.1",
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
     "tailwindcss": "4.3.5",
